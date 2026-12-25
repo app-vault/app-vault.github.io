@@ -93,4 +93,8 @@
     parts.push("</svg>");
     qrHost.innerHTML = parts.join("");
   }
+
+  // Adresse de cette page, affichée dans la carte « Partager » (déplacé depuis le petit script intégré des fiches).
+  var pageUrl = document.getElementById("page-url");
+  if (pageUrl) pageUrl.textContent = window.location.href.split("#")[0];
 })();

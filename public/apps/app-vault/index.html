@@ -6,6 +6,7 @@
   <title>App Vault · App Vault</title>
   <meta name="description" content="L&#39;application App Vault : toutes nos applis sur votre téléphone.">
   <meta name="theme-color" content="#161410">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <link rel="icon" href="../../media/mproshot-ai/favicon-32.png" type="image/png">
   <link rel="apple-touch-icon" href="../../media/mproshot-ai/apple-touch-icon.png">
   <link rel="stylesheet" href="../../assets/site.css">
@@ -59,6 +60,7 @@
           <p>Installez App Vault pour voir toutes nos applications, les télécharger et recevoir une alerte quand une nouvelle application ou une nouvelle version arrive.</p>
           
           
+          <p><a href="mailto:genzrdp@gmail.com?subject=Signaler%20un%20probl%C3%A8me%20%3A%20App%20Vault">Signaler un problème</a></p>
         </section>
         <section class="panel">
           <h2>Nouveautés de la version 1.0.4</h2>
@@ -81,6 +83,8 @@
             <div><dt>Android minimum</dt><dd>Android 7.0 ou version ultérieure (API 24)</dd></div>
             <div><dt>Taille du fichier</dt><dd>1 204 114 octets (environ 1 Mo)</dd></div>
             <div class="wide"><dt>Empreinte SHA-256</dt><dd class="sha">68e96675f4c92ed65d412f4c4b2a42632be9679e38ab768c753d391256375c77</dd></div>
+            <div class="wide"><dt>Certificat de signature (SHA-256)</dt><dd data-cert="20e4fd2d1da194d05a8bf7e26f18e7249687dc529d938a1f3cb0f0b2ce703bcc">20e4fd2d1da194d05a8bf7e26f18e7249687dc529d938a1f3cb0f0b2ce703bcc</dd></div>
+            <div class="wide"><dt>Analyse antivirus</dt><dd>0 détection sur 67 antivirus, le 24 décembre 2026 · <a href="https://www.virustotal.com/gui/file/68e96675f4c92ed65d412f4c4b2a42632be9679e38ab768c753d391256375c77" target="_blank" rel="noopener">Voir le rapport VirusTotal</a></dd></div>
           </dl>
           <p><button class="button" type="button" id="copy-sha" data-sha="68e96675f4c92ed65d412f4c4b2a42632be9679e38ab768c753d391256375c77" data-done="Empreinte copiée." data-fail="La copie a échoué. Le lien est affiché ci-dessous.">Copier l&#39;empreinte</button></p>
           </details>
@@ -102,15 +106,10 @@
     </div>
     <script src="../../assets/qrcode-generator.js" defer></script>
     <script src="../../assets/site.js" defer></script>
-    <script defer>
-      document.addEventListener("DOMContentLoaded", function () {
-        var el = document.getElementById("page-url");
-        if (el) el.textContent = window.location.href.split("#")[0];
-      });
-    </script>
   </main>
   <footer class="site-footer">
-    <div class="wrap"><p>Téléchargez uniquement depuis les pages officielles de ce site.</p></div>
+    <div class="wrap"><p>Téléchargez uniquement depuis les pages officielles de ce site.</p>
+      <p><a href="../../aide/">Aide</a> · <a href="../../confidentialite/">Confidentialité</a> · <a href="mailto:genzrdp@gmail.com?subject=Signaler%20un%20probl%C3%A8me%20%3A%20site%20App%20Vault">Signaler un problème</a></p></div>
   </footer>
 </body>
 </html>

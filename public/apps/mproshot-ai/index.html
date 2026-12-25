@@ -6,6 +6,7 @@
   <title>MProShot AI · App Vault</title>
   <meta name="description" content="Transforme un selfie en portrait de studio grâce à l&#39;IA.">
   <meta name="theme-color" content="#161410">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <link rel="icon" href="../../media/mproshot-ai/favicon-32.png" type="image/png">
   <link rel="apple-touch-icon" href="../../media/mproshot-ai/apple-touch-icon.png">
   <link rel="stylesheet" href="../../assets/site.css">
@@ -63,6 +64,7 @@
           <p>MProShot AI transforme un selfie en portrait de style studio grâce à l&#39;IA. L&#39;application utilise des crédits. Vous pouvez la parcourir sans créer de compte.</p>
           <p><a href="https://mproshot.com">Site de l&#39;application</a></p>
           <p><a href="https://mproshot.com/privacy">Politique de confidentialité</a></p>
+          <p><a href="mailto:genzrdp@gmail.com?subject=Signaler%20un%20probl%C3%A8me%20%3A%20MProShot%20AI">Signaler un problème</a></p>
         </section>
         <section class="panel">
           <h2>Nouveautés de la version 1.0.4</h2>
@@ -85,6 +87,8 @@
             <div><dt>Android minimum</dt><dd>Android 7.0 ou version ultérieure (API 24)</dd></div>
             <div><dt>Taille du fichier</dt><dd>96 960 594 octets (environ 92 Mo)</dd></div>
             <div class="wide"><dt>Empreinte SHA-256</dt><dd class="sha">3bdfabbb5a09d484f2e6ac8e15304c4024f16ffd9f1cd798f983f96766e50592</dd></div>
+            <div class="wide"><dt>Certificat de signature (SHA-256)</dt><dd data-cert="792d91207927826c2ce50c4899c5de16569a81fd1a5bc8184568e76a8767bf02">792d91207927826c2ce50c4899c5de16569a81fd1a5bc8184568e76a8767bf02</dd></div>
+            <div class="wide"><dt>Analyse antivirus</dt><dd>0 détection sur 68 antivirus, le 24 décembre 2026 · <a href="https://www.virustotal.com/gui/file/3bdfabbb5a09d484f2e6ac8e15304c4024f16ffd9f1cd798f983f96766e50592" target="_blank" rel="noopener">Voir le rapport VirusTotal</a></dd></div>
           </dl>
           <p><button class="button" type="button" id="copy-sha" data-sha="3bdfabbb5a09d484f2e6ac8e15304c4024f16ffd9f1cd798f983f96766e50592" data-done="Empreinte copiée." data-fail="La copie a échoué. Le lien est affiché ci-dessous.">Copier l&#39;empreinte</button></p>
           </details>
@@ -106,15 +110,10 @@
     </div>
     <script src="../../assets/qrcode-generator.js" defer></script>
     <script src="../../assets/site.js" defer></script>
-    <script defer>
-      document.addEventListener("DOMContentLoaded", function () {
-        var el = document.getElementById("page-url");
-        if (el) el.textContent = window.location.href.split("#")[0];
-      });
-    </script>
   </main>
   <footer class="site-footer">
-    <div class="wrap"><p>Téléchargez uniquement depuis les pages officielles de ce site.</p></div>
+    <div class="wrap"><p>Téléchargez uniquement depuis les pages officielles de ce site.</p>
+      <p><a href="../../aide/">Aide</a> · <a href="../../confidentialite/">Confidentialité</a> · <a href="mailto:genzrdp@gmail.com?subject=Signaler%20un%20probl%C3%A8me%20%3A%20site%20App%20Vault">Signaler un problème</a></p></div>
   </footer>
 </body>
 </html>

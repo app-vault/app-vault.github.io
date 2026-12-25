@@ -6,6 +6,7 @@
   <title>App Vault · App Vault</title>
   <meta name="description" content="The App Vault app: all our apps on your phone.">
   <meta name="theme-color" content="#161410">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
   <link rel="icon" href="../../../media/mproshot-ai/favicon-32.png" type="image/png">
   <link rel="apple-touch-icon" href="../../../media/mproshot-ai/apple-touch-icon.png">
   <link rel="stylesheet" href="../../../assets/site.css">
@@ -59,6 +60,7 @@
           <p>Install App Vault to see all our apps, download them and get an alert when a new app or a new version arrives.</p>
           
           
+          <p><a href="mailto:genzrdp@gmail.com?subject=Report%20a%20problem%3A%20App%20Vault">Report a problem</a></p>
         </section>
         <section class="panel">
           <h2>What&#39;s new in this version 1.0.4</h2>
@@ -81,6 +83,8 @@
             <div><dt>Minimum Android</dt><dd>Android 7.0 or later (API 24)</dd></div>
             <div><dt>File size</dt><dd>1,204,114 bytes (about 1 MB)</dd></div>
             <div class="wide"><dt>SHA-256 checksum</dt><dd class="sha">68e96675f4c92ed65d412f4c4b2a42632be9679e38ab768c753d391256375c77</dd></div>
+            <div class="wide"><dt>Signing certificate (SHA-256)</dt><dd data-cert="20e4fd2d1da194d05a8bf7e26f18e7249687dc529d938a1f3cb0f0b2ce703bcc">20e4fd2d1da194d05a8bf7e26f18e7249687dc529d938a1f3cb0f0b2ce703bcc</dd></div>
+            <div class="wide"><dt>Antivirus scan</dt><dd>0 detections out of 67 antivirus engines, on December 24, 2026 · <a href="https://www.virustotal.com/gui/file/68e96675f4c92ed65d412f4c4b2a42632be9679e38ab768c753d391256375c77" target="_blank" rel="noopener">View the VirusTotal report</a></dd></div>
           </dl>
           <p><button class="button" type="button" id="copy-sha" data-sha="68e96675f4c92ed65d412f4c4b2a42632be9679e38ab768c753d391256375c77" data-done="Checksum copied." data-fail="Copy failed. The link is shown below.">Copy checksum</button></p>
           </details>
@@ -102,15 +106,10 @@
     </div>
     <script src="../../../assets/qrcode-generator.js" defer></script>
     <script src="../../../assets/site.js" defer></script>
-    <script defer>
-      document.addEventListener("DOMContentLoaded", function () {
-        var el = document.getElementById("page-url");
-        if (el) el.textContent = window.location.href.split("#")[0];
-      });
-    </script>
   </main>
   <footer class="site-footer">
-    <div class="wrap"><p>Download only from the official pages of this site.</p></div>
+    <div class="wrap"><p>Download only from the official pages of this site.</p>
+      <p><a href="../../../en/help/">Help</a> · <a href="../../../en/privacy/">Privacy</a> · <a href="mailto:genzrdp@gmail.com?subject=Report%20a%20problem%3A%20App%20Vault%20website">Report a problem</a></p></div>
   </footer>
 </body>
 </html>
