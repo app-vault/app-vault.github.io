@@ -255,6 +255,27 @@ a:hover { color: var(--ink); }
   cursor: not-allowed;
 }
 
+/* Bouton « Télécharger pour PC Windows » : même style que le bouton APK, classe distincte. */
+.download-pc {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 56px;
+  margin-top: 12px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--gold);
+  color: #fffdf8;
+  font: inherit;
+  font-weight: 750;
+  font-size: 1.15rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.download-pc:hover { background: var(--gold-deep); color: #fffdf8; }
+
 .hint { margin: 10px 0 0; color: var(--muted); }
 
 .facts {
