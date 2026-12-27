@@ -34,7 +34,7 @@
       <img src="../../../media/emii/icone.jpg" width="84" height="84" alt="Emii icon">
       <div>
         <h1>Emii</h1>
-        <p>Version 4.0.0</p>
+        <p>Version 4.3.0</p>
       </div>
     </div>
     <div id="ios-banner" class="ios-banner">
@@ -44,8 +44,8 @@
       <div>
         <section class="panel" aria-labelledby="download-heading">
           <h2 id="download-heading">Download APK</h2>
-          <a class="download" href="https://github.com/app-vault/app-vault.github.io/releases/download/emii-4.0.0/emii-4.0.0.apk" download="emii-4.0.0.apk">Download APK</a>
-          <a class="download-pc" href="https://github.com/app-vault/app-vault.github.io/releases/download/emii-4.0.0/Emii-4.0.0-Setup.exe" download="Emii-4.0.0-Setup.exe">Download for Windows PC</a>
+          <a class="download" href="https://github.com/app-vault/app-vault.github.io/releases/download/emii-4.3.0/emii-4.3.0.apk" download="emii-4.3.0.apk">Download APK</a>
+          <a class="download-pc" href="https://github.com/app-vault/app-vault.github.io/releases/download/emii-4.3.0/Emii-4.3.0-Setup.exe" download="Emii-4.3.0-Setup.exe">Download for Windows PC</a>
           <p class="hint">The download starts as soon as you tap the button.</p>
         </section>
         <section class="panel">
@@ -56,13 +56,14 @@
           <p><a href="mailto:emii721@tutamail.com?subject=Report%20a%20problem%3A%20Emii">Report a problem</a></p>
         </section>
         <section class="panel">
-          <h2>What&#39;s new in this version 4.0.0</h2>
-          <ul class="steps"><li>Built-in visual browser: sites open inside Emii with their images, colors, videos and JavaScript, with Tor, DuckDuckGo and Brave Search to choose from.</li><li>Local AI: native loading of GGUF models on Windows and Android, and a fix for the model name sent to Ollama.</li><li>Phone ↔ PC pairing with an encrypted QR code and password, plus automatic Android or Windows detection.</li><li>Offline encrypted messaging by Emii ID: text, photo or PDF, readable only by the recipient, and a 3-tab Mail screen with the send button always visible.</li><li>Open Source systems, multi-tab terminal, local memory, automations and offline vision/OCR.</li><li>Windows PC: 1-click installer Emii-4.0.0-Setup.exe and portable zip version.</li></ul>
+          <h2>What&#39;s new in this version 4.3.0</h2>
+          <ul class="steps"><li>Independent security audit verified at 97/100 (up from 61/100 in 4.0.0): dedicated RSA-4096 release signing (CN=Emii Release), Dart obfuscation and anti-external-control protection enabled by default.</li><li>New Radio / Walkie-Talkie module: AES-256-GCM encrypted LAN Push-to-Talk (PBKDF2-HMAC-SHA256, authenticated anti-replay) plus LoRa / Meshtastic USB/COM/BLE hardware detection and built-in hardware guide.</li><li>100% isolated built-in browser (Tor, DuckDuckGo and Brave Search) with a 1-click "Check IP / Tor" button.</li><li>Hardened local AI: mandatory SHA-256 verification on local GGUF model imports (signed catalog or user-provided hash).</li><li>Hardened encrypted messaging: non-Ed25519 IDs rejected everywhere and TOFU "Safety Number to verify" badge on new contacts.</li><li>Windows PC: 1-click installer Emii-4.3.0-Setup.exe and portable zip emii-4.3.0-windows.zip.</li></ul>
         </section>
         <section class="panel">
           <h2>Install</h2>
           <ol class="steps"><li>When the file is available, tap Download and wait until the download finishes.</li><li>Open the downloaded file.</li><li>If Android asks to allow installs from this source, allow it for this source.</li><li>Tap Install.</li></ol>
           <p class="note">Android shows a warning for apps installed outside the Play Store. That is expected. Download only from this official page.</p>
+          <p class="note">Upgrading from 4.0.0: export an encrypted <code>.emii</code> backup first, uninstall 4.0.0 (previous debug signature), then install 4.3.0.</p>
           <p class="note">On an iPhone, the APK does not work.</p>
         </section>
       </div>
@@ -71,15 +72,15 @@
           <details class="tech">
           <summary><h2>Technical details</h2></summary>
           <dl class="facts">
-            <div><dt>Version</dt><dd>4.0.0 (3017)</dd></div>
+            <div><dt>Version</dt><dd>4.3.0 (3021)</dd></div>
             <div><dt>Package name</dt><dd>com.emii.app</dd></div>
             <div><dt>Minimum Android</dt><dd>Android 7.0 or later (API 24)</dd></div>
-            <div><dt>File size</dt><dd>42,631,908 bytes (about 40 MB)</dd></div>
-            <div class="wide"><dt>SHA-256 checksum</dt><dd class="sha">b6a5e57f3df4b6f2c45af88265269640e38474609e38ec19c338d96e4301ee1c</dd></div>
-            <div class="wide"><dt>Signing certificate (SHA-256)</dt><dd data-cert="1d1b164b839b61d557a81d0093870d2ade50e4a37f1101edf423974f93893816">1d1b164b839b61d557a81d0093870d2ade50e4a37f1101edf423974f93893816</dd></div>
-            <div class="wide"><dt>SHA-256 checksum of the Windows file</dt><dd>6ba713ede3d66e637223c6c6e69fff1c7ae71124550be7f99e69732f9bc0e2c3</dd></div>
+            <div><dt>File size</dt><dd>43,650,176 bytes (about 42 MB)</dd></div>
+            <div class="wide"><dt>SHA-256 checksum</dt><dd class="sha">03962bf338401c035e12345c5acb30f175c5731ea2c3186040584891bf10888e</dd></div>
+            <div class="wide"><dt>Signing certificate (SHA-256)</dt><dd data-cert="e7407dee0bc189f530e3edfe06244176984f60c5332ba0de651ca3520dc9307a">e7407dee0bc189f530e3edfe06244176984f60c5332ba0de651ca3520dc9307a</dd></div>
+            <div class="wide"><dt>SHA-256 checksum of the Windows file</dt><dd>d5e689a3e95322782fd117d7c1569988b76f65ccbcd0e124c4a85b221d18d267</dd></div>
           </dl>
-          <p><button class="button" type="button" id="copy-sha" data-sha="b6a5e57f3df4b6f2c45af88265269640e38474609e38ec19c338d96e4301ee1c" data-done="Checksum copied." data-fail="Copy failed. The link is shown below.">Copy checksum</button></p>
+          <p><button class="button" type="button" id="copy-sha" data-sha="03962bf338401c035e12345c5acb30f175c5731ea2c3186040584891bf10888e" data-done="Checksum copied." data-fail="Copy failed. The link is shown below.">Copy checksum</button></p>
           </details>
         </section>
         <section class="panel">

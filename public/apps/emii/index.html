@@ -34,7 +34,7 @@
       <img src="../../media/emii/icone.jpg" width="84" height="84" alt="Icône de Emii">
       <div>
         <h1>Emii</h1>
-        <p>Version 4.0.0</p>
+        <p>Version 4.3.0</p>
       </div>
     </div>
     <div id="ios-banner" class="ios-banner">
@@ -44,8 +44,8 @@
       <div>
         <section class="panel" aria-labelledby="download-heading">
           <h2 id="download-heading">Télécharger l&#39;APK</h2>
-          <a class="download" href="https://github.com/app-vault/app-vault.github.io/releases/download/emii-4.0.0/emii-4.0.0.apk" download="emii-4.0.0.apk">Télécharger l&#39;APK</a>
-          <a class="download-pc" href="https://github.com/app-vault/app-vault.github.io/releases/download/emii-4.0.0/Emii-4.0.0-Setup.exe" download="Emii-4.0.0-Setup.exe">Télécharger pour PC Windows</a>
+          <a class="download" href="https://github.com/app-vault/app-vault.github.io/releases/download/emii-4.3.0/emii-4.3.0.apk" download="emii-4.3.0.apk">Télécharger l&#39;APK</a>
+          <a class="download-pc" href="https://github.com/app-vault/app-vault.github.io/releases/download/emii-4.3.0/Emii-4.3.0-Setup.exe" download="Emii-4.3.0-Setup.exe">Télécharger pour PC Windows</a>
           <p class="hint">Le téléchargement commence dès que vous touchez le bouton.</p>
         </section>
         <section class="panel">
@@ -56,13 +56,14 @@
           <p><a href="mailto:emii721@tutamail.com?subject=Signaler%20un%20probl%C3%A8me%20%3A%20Emii">Signaler un problème</a></p>
         </section>
         <section class="panel">
-          <h2>Nouveautés de la version 4.0.0</h2>
-          <ul class="steps"><li>Navigateur visuel intégré : les sites s'affichent dans Emii avec leurs photos, couleurs, vidéos et JavaScript, avec Tor, DuckDuckGo et Brave Search au choix.</li><li>IA locale : chargement natif des modèles GGUF sur Windows et Android, et correction du nom de modèle envoyé à Ollama.</li><li>Appairage téléphone ↔ PC par QR code chiffré et mot de passe, avec détection automatique Android ou Windows.</li><li>Messagerie chiffrée hors ligne par identifiant Emii : texte, photo ou PDF, lisible seulement par le destinataire, et écran E-mail en 3 onglets avec le bouton d'envoi toujours visible.</li><li>Systèmes Open Source, terminal multi-onglets, mémoire locale, automatisations et vision/OCR hors ligne.</li><li>PC Windows : installateur 1 clic Emii-4.0.0-Setup.exe et version portable en zip.</li></ul>
+          <h2>Nouveautés de la version 4.3.0</h2>
+          <ul class="steps"><li>Audit de sécurité indépendant validé à 97/100 (contre 61/100 en 4.0.0) : signature release dédiée RSA-4096 (CN=Emii Release), obfuscation Dart et protection anti-contrôle externe activée par défaut.</li><li>Nouveau module Radio / Talkie-Walkie : Push-to-Talk LAN chiffré AES-256-GCM (PBKDF2-HMAC-SHA256, anti-rejeu authentifié) et détection matériel LoRa / Meshtastic (USB/COM/BLE) avec guide matériel intégré.</li><li>Navigateur interne 100 % isolé (Tor, DuckDuckGo et Brave Search au choix) avec bouton 1 clic « Vérifier IP / Tor ».</li><li>IA locale durcie : vérification SHA-256 obligatoire sur les imports de modèles GGUF locaux (catalogue signé ou hash saisi).</li><li>Messagerie chiffrée durcie : rejet des identifiants sans clé Ed25519 et badge « Safety Number à vérifier » (TOFU) sur les nouveaux contacts.</li><li>PC Windows : installateur 1 clic Emii-4.3.0-Setup.exe et version portable emii-4.3.0-windows.zip.</li></ul>
         </section>
         <section class="panel">
           <h2>Installation</h2>
           <ol class="steps"><li>Quand le fichier est disponible, touchez Télécharger et attendez la fin du téléchargement.</li><li>Ouvrez le fichier téléchargé.</li><li>Si Android demande l&#39;autorisation d&#39;installer des applications depuis cette source, acceptez pour cette source.</li><li>Touchez Installer.</li></ol>
           <p class="note">Android affiche un avertissement lorsqu&#39;une application est installée en dehors du Play Store. C&#39;est normal. Téléchargez uniquement depuis cette page officielle.</p>
+          <p class="note">Mise à jour depuis la 4.0.0 : exportez d&#39;abord une sauvegarde chiffrée <code>.emii</code>, désinstallez la 4.0.0 (ancienne signature debug), puis installez la 4.3.0.</p>
           <p class="note">Sur iPhone, le fichier APK ne fonctionne pas.</p>
         </section>
       </div>
@@ -71,15 +72,15 @@
           <details class="tech">
           <summary><h2>Détails techniques</h2></summary>
           <dl class="facts">
-            <div><dt>Version</dt><dd>4.0.0 (3017)</dd></div>
+            <div><dt>Version</dt><dd>4.3.0 (3021)</dd></div>
             <div><dt>Nom du paquet</dt><dd>com.emii.app</dd></div>
             <div><dt>Android minimum</dt><dd>Android 7.0 ou version ultérieure (API 24)</dd></div>
-            <div><dt>Taille du fichier</dt><dd>42 631 908 octets (environ 40 Mo)</dd></div>
-            <div class="wide"><dt>Empreinte SHA-256</dt><dd class="sha">b6a5e57f3df4b6f2c45af88265269640e38474609e38ec19c338d96e4301ee1c</dd></div>
-            <div class="wide"><dt>Certificat de signature (SHA-256)</dt><dd data-cert="1d1b164b839b61d557a81d0093870d2ade50e4a37f1101edf423974f93893816">1d1b164b839b61d557a81d0093870d2ade50e4a37f1101edf423974f93893816</dd></div>
-            <div class="wide"><dt>Empreinte SHA-256 du fichier Windows</dt><dd>6ba713ede3d66e637223c6c6e69fff1c7ae71124550be7f99e69732f9bc0e2c3</dd></div>
+            <div><dt>Taille du fichier</dt><dd>43 650 176 octets (environ 42 Mo)</dd></div>
+            <div class="wide"><dt>Empreinte SHA-256</dt><dd class="sha">03962bf338401c035e12345c5acb30f175c5731ea2c3186040584891bf10888e</dd></div>
+            <div class="wide"><dt>Certificat de signature (SHA-256)</dt><dd data-cert="e7407dee0bc189f530e3edfe06244176984f60c5332ba0de651ca3520dc9307a">e7407dee0bc189f530e3edfe06244176984f60c5332ba0de651ca3520dc9307a</dd></div>
+            <div class="wide"><dt>Empreinte SHA-256 du fichier Windows</dt><dd>d5e689a3e95322782fd117d7c1569988b76f65ccbcd0e124c4a85b221d18d267</dd></div>
           </dl>
-          <p><button class="button" type="button" id="copy-sha" data-sha="b6a5e57f3df4b6f2c45af88265269640e38474609e38ec19c338d96e4301ee1c" data-done="Empreinte copiée." data-fail="La copie a échoué. Le lien est affiché ci-dessous.">Copier l&#39;empreinte</button></p>
+          <p><button class="button" type="button" id="copy-sha" data-sha="03962bf338401c035e12345c5acb30f175c5731ea2c3186040584891bf10888e" data-done="Empreinte copiée." data-fail="La copie a échoué. Le lien est affiché ci-dessous.">Copier l&#39;empreinte</button></p>
           </details>
         </section>
         <section class="panel">
